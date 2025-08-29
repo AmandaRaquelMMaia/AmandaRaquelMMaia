@@ -1,9 +1,7 @@
 ##Oiii sou a Amanda Maia
 
-- 🙍🏿‍♀️ Ela/Dela
-- 📕 Ensino médio completo
-- 📚 Cursando Técnico em Ánalise e Desenvolvimento de Sistema
-- 📖 Estudando Cloud AWS
+- 📕 Ciências da computação - Em andamento 
+- 📚 Técnico em Ánalise e Desenvolvimento de Sistema - Cursando
 
 ##
 
