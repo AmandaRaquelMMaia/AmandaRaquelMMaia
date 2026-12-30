@@ -4,7 +4,6 @@ Estagiária de **Quality Assurance (QA)** em atuação remota na **FENCOM**, foc
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanda-maia-7454b216b/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amandaraquelmendesmaia@gmail.com)
-[![Beacons](https://img.shields.io/badge/Beacons-111827?style=for-the-badge&logo=linktree&logoColor=white)](https://beacons.ai/AmandaRaquelMMaia)
 
 ---
 
@@ -33,8 +32,3 @@ Estagiária de **Quality Assurance (QA)** em atuação remota na **FENCOM**, foc
 - **Técnico em Desenvolvimento de Sistemas** — Proz Educação — *Concluído*
 - **Inglês** — Em evolução contínua (leitura técnica e conversação)
 
----
-
-## 📌 Repositórios em destaque
-- **Projeto Integrador** — Trabalhos acadêmicos e colaboração em equipe.
-- Dica: fixe no topo apenas repositórios com `README`, prints ou evidências de teste (API, SQL ou automação), escondendo rascunhos vazios.
