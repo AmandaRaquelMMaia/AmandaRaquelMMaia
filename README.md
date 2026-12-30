@@ -37,8 +37,7 @@ Estagiária de **Quality Assurance (QA)** em atuação remota na **FENCOM**, foc
 ## 📊 Estatísticas no GitHub
 
 <p align="center">
-  <img src="./assets/stats.svg" alt="Estatísticas de AmandaRaquelMMaia no GitHub" height="165" />
   <a href="https://github.com/AmandaRaquelMMaia">
-    <img src="./assets/stats.svg" alt="Estatísticas de AmandaRaquelMMaia no GitHub" height="165" />
+    <img src="./assets/github-metrics.svg" alt="Estatísticas e linguagens de AmandaRaquelMMaia no GitHub" width="100%" />
   </a>
 </p>
