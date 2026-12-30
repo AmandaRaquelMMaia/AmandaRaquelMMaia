@@ -32,3 +32,13 @@ Estagiária de **Quality Assurance (QA)** em atuação remota na **FENCOM**, foc
 - **Técnico em Desenvolvimento de Sistemas** — Proz Educação — *Concluído*
 - **Inglês** — Em evolução contínua (leitura técnica e conversação)
 
+---
+
+## 📊 Estatísticas no GitHub
+
+<p align="center">
+  <img src="./assets/stats.svg" alt="Estatísticas de AmandaRaquelMMaia no GitHub" height="165" />
+  <a href="https://github.com/AmandaRaquelMMaia">
+    <img src="./assets/stats.svg" alt="Estatísticas de AmandaRaquelMMaia no GitHub" height="165" />
+  </a>
+</p>
