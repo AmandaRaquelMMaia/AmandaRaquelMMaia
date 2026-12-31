@@ -1,6 +1,6 @@
 # Olá, eu sou a Amanda Maia 👋
 
-Estagiária de **Quality Assurance (QA)** em atuação remota na **FENCOM**, focada em testes funcionais, de regressão e de APIs e qualidade de software. Graduanda em **Ciência da Computação** na **Una Contagem** e técnica em **Desenvolvimento de Sistemas** pela **Proz Educação**. No momento estou em busca de aprofundar meus conhecimentos na área de testes manuais e em especial, na automação.
+Estagiária de **Quality Assurance (QA)** em atuação remota na **FENCOM**, focada em testes funcionais, de regressão e de APIs e qualidade de software. Graduanda em **Ciência da Computação** na **Una Contagem** e técnica em **Desenvolvimento de Sistemas** pela **Proz Educação**. Em constante busca de aprofundar meus conhecimentos na área de testes manuais e em especial, na automação.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amanda-maia-7454b216b/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amandaraquelmendesmaia@gmail.com)
@@ -28,7 +28,7 @@ Estagiária de **Quality Assurance (QA)** em atuação remota na **FENCOM**, foc
 ---
 
 ## 🎓 Formação & Idiomas
-- **Bacharelado em Ciência da Computação** — Centro Universitário Una (EAD · Contagem) — *Em andamento*
+- **Bacharelado em Ciência da Computação** — Centro Universitário Una — *Em andamento*
 - **Técnico em Desenvolvimento de Sistemas** — Proz Educação — *Concluído*
 - **Inglês** — A2 (leitura técnica e conversação) - *Em andamento*
 
