@@ -20,7 +20,7 @@ Estagiária de **Quality Assurance (QA)** em atuação remota na **FENCOM**, foc
 
 | Categoria | Tecnologias |
 | :--- | :--- |
-| **QA & Automação** | Postman · BDD / Gherkin · Playwright · Selenium |
+| **QA & Automação** | *Postman* · BDD / Gherkin · Playwright · Selenium |
 | **Linguagens & Web** | Python · JavaScript · HTML5 · CSS3 |
 | **Banco de Dados** | SQL · MySQL · DBeaver |
 | **Versionamento & Ambiente** | Git · GitHub · GitLab · VS Code · Eclipse |
@@ -30,7 +30,7 @@ Estagiária de **Quality Assurance (QA)** em atuação remota na **FENCOM**, foc
 ## 🎓 Formação & Idiomas
 - **Bacharelado em Ciência da Computação** — Centro Universitário Una (EAD · Contagem) — *Em andamento*
 - **Técnico em Desenvolvimento de Sistemas** — Proz Educação — *Concluído*
-- **Inglês** — Em evolução contínua (leitura técnica e conversação)
+- **Inglês** — A2 (leitura técnica e conversação) - *Em andamento*
 
 ---
 
